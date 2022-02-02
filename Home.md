@@ -1,4 +1,4 @@
-# **Screenshots of the Website** #
+# **Demo of the Website** #
 
 ## Demo video ##
 Link to the demo video:<br>
