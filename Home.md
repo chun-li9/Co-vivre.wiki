@@ -1,5 +1,3 @@
-Welcome to the Co-vivre wiki!
-
 # **Screenshots of the Website** #
 
 ### Current situation ###
